@@ -68,15 +68,15 @@
   <g clip-path="url(#textClip)" opacity="0.3">
     <!-- Flow line 1 -->
     <path d="M-50,80 Q300,40 600,80 Q900,120 1250,80" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="20,15" opacity="0.4">
-      <animate attributeName="stroke-dashoffset" values="0;-200" dur="8s" repeatCount="indefinite" linear />
+      <animate attributeName="stroke-dashoffset" values="0;-200" dur="8s" repeatCount="indefinite" />
     </path>
     <!-- Flow line 2 -->
     <path d="M-50,220 Q300,260 600,220 Q900,180 1250,220" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="20,15" opacity="0.4">
-      <animate attributeName="stroke-dashoffset" values="0;-200" dur="10s" repeatCount="indefinite" linear />
+      <animate attributeName="stroke-dashoffset" values="0;-200" dur="10s" repeatCount="indefinite" />
     </path>
     <!-- Flow line 3 -->
     <path d="M-50,150 Q300,120 600,150 Q900,180 1250,150" fill="none" stroke="#f472b6" stroke-width="1" stroke-dasharray="15,10" opacity="0.3">
-      <animate attributeName="stroke-dashoffset" values="0;-150" dur="6s" repeatCount="indefinite" linear />
+      <animate attributeName="stroke-dashoffset" values="0;-150" dur="6s" repeatCount="indefinite" />
     </path>
   </g>
 
@@ -118,48 +118,48 @@
   <g clip-path="url(#textClip)" opacity="0.25">
     <g>
       <rect x="50" y="130" width="80" height="100" rx="4" fill="#1e293b" stroke="#3b82f6" stroke-width="1">
-        <animate attributeName="x" values="50;1150;50" dur="15s" repeatCount="indefinite" linear />
-        <animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.1;0.9;1" dur="15s" repeatCount="indefinite" linear />
+        <animate attributeName="x" values="50;1150;50" dur="15s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.1;0.9;1" dur="15s" repeatCount="indefinite" />
       </rect>
       <line x1="70" y1="150" x2="110" y2="150" stroke="#60a5fa" stroke-width="2">
-        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="110;1210;110" dur="15s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="110;1210;110" dur="15s" repeatCount="indefinite" />
       </line>
       <line x1="70" y1="170" x2="100" y2="170" stroke="#64748b" stroke-width="1.5">
-        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="100;1200;100" dur="15s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="100;1200;100" dur="15s" repeatCount="indefinite" />
       </line>
       <line x1="70" y1="190" x2="95" y2="190" stroke="#64748b" stroke-width="1.5">
-        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="95;1195;95" dur="15s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="70;1170;70" dur="15s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="95;1195;95" dur="15s" repeatCount="indefinite" />
       </line>
     </g>
     <g>
       <rect x="300" y="120" width="70" height="90" rx="4" fill="#1e293b" stroke="#a78bfa" stroke-width="1">
-        <animate attributeName="x" values="300;1400;300" dur="18s" repeatCount="indefinite" linear />
-        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.1;0.9;1" dur="18s" repeatCount="indefinite" linear />
+        <animate attributeName="x" values="300;1400;300" dur="18s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.1;0.9;1" dur="18s" repeatCount="indefinite" />
       </rect>
       <line x1="315" y1="140" x2="355" y2="140" stroke="#a78bfa" stroke-width="1.5">
-        <animate attributeName="x1" values="315;1415;315" dur="18s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="355;1455;355" dur="18s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="315;1415;315" dur="18s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="355;1455;355" dur="18s" repeatCount="indefinite" />
       </line>
       <line x1="315" y1="160" x2="350" y2="160" stroke="#64748b" stroke-width="1">
-        <animate attributeName="x1" values="315;1415;315" dur="18s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="350;1450;350" dur="18s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="315;1415;315" dur="18s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="350;1450;350" dur="18s" repeatCount="indefinite" />
       </line>
     </g>
     <g>
       <rect x="600" y="140" width="75" height="95" rx="4" fill="#1e293b" stroke="#f472b6" stroke-width="1">
-        <animate attributeName="x" values="600;1300;600" dur="16s" repeatCount="indefinite" linear />
-        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.1;0.9;1" dur="16s" repeatCount="indefinite" linear />
+        <animate attributeName="x" values="600;1300;600" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.1;0.9;1" dur="16s" repeatCount="indefinite" />
       </rect>
       <line x1="618" y1="160" x2="658" y2="160" stroke="#f472b6" stroke-width="1.5">
-        <animate attributeName="x1" values="618;1318;618" dur="16s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="658;1358;658" dur="16s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="618;1318;618" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="658;1358;658" dur="16s" repeatCount="indefinite" />
       </line>
       <line x1="618" y1="180" x2="653" y2="180" stroke="#64748b" stroke-width="1">
-        <animate attributeName="x1" values="618;1318;618" dur="16s" repeatCount="indefinite" linear />
-        <animate attributeName="x2" values="653;1353;653" dur="16s" repeatCount="indefinite" linear />
+        <animate attributeName="x1" values="618;1318;618" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="653;1353;653" dur="16s" repeatCount="indefinite" />
       </line>
     </g>
   </g>
@@ -179,7 +179,7 @@
 
   <!-- Title (FOREGROUND - no animations that hide it) -->
   <text x="600" y="115" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" filter="url(#titleGlow)">
-    Awesome OCR Bill Capture & AP Automation
+    Awesome OCR Bill Capture &amp; AP Automation
   </text>
 
   <!-- Subtitle (FOREGROUND) -->
