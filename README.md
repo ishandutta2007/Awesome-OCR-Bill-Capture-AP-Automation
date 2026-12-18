@@ -51,9 +51,9 @@ The **OCR Bill Capture & AP Automation** market is estimated at **$4.2B in 2026*
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending) — badges link to stargazers page*
+*Sorted by GitHub_Stars (descending) — badges link to stargazers page*
 
-| # | Project | ⭐ Stars | Description | License | Best For |
+| # | Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---|---------|---------|-------------|---------|----------|
 | 1 | **[Akaunting](https://github.com/akaunting/akaunting)** | [![Akaunting Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social)](https://github.com/akaunting/akaunting/stargazers) | Modular business ERP & self-hosted accounting (PHP). Double-entry bookkeeping, GL, chart of accounts. Module-based marketplace. AP: record vendor bills/receipts. Multi-tenant, RBAC. | AGPL-3.0 | Small businesses wanting self-hosted accounting with bill management |
 | 2 | **[BigCapital](https://github.com/bigcapitalhq/bigcapital)** | [![BigCapital Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social)](https://github.com/bigcapitalhq/bigcapital/stargazers) | Cloud accounting management system (TypeScript). Multi-tenant, multi-branch, regional currencies. Bank feed management (token exchange, webhooks, rule-based categorization). End-to-end AP workflow. | AGPL-3.0 | Developers wanting self-hosted accounting foundation with AP workflow & bank feed integration |
